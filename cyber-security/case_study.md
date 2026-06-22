@@ -17,7 +17,7 @@ Scans persist to a mounted `/data/reports/` volume, so report history survives c
 
 Traditional penetration tests are point-in-time engagements: expensive, scheduled quarterly or annually, and stale the moment infrastructure changes. Between engagements, infrastructure drifts — a new deploy reintroduces a missing security header, a TLS certificate slides toward expiry, a debug `/.env` route gets shipped, or a freshly built JS bundle leaks an API key.
 
-Cyber Security was built to close that gap with *continuous* automated scanning: cheap to run, repeatable, and producing reports a non-specialist can read. [NEEDS CONFIRMATION] The motivation was to give a small portfolio of production sites ongoing, low-cost security regression coverage rather than relying on one-off audits. The diff-against-baseline model means each report highlights what is *new* since the last run, turning a scanner into a security-regression tripwire rather than a wall of repeated noise.
+Cyber Security was built to close that gap with *continuous* automated scanning: cheap to run, repeatable, and producing reports a non-specialist can read. The motivation was to give a small portfolio of production sites ongoing, low-cost security regression coverage rather than relying on one-off audits. The diff-against-baseline model means each report highlights what is *new* since the last run, turning a scanner into a security-regression tripwire rather than a wall of repeated noise.
 
 ## Case Study
 

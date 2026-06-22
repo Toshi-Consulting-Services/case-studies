@@ -12,9 +12,9 @@ Multi-tenancy is enforced server-side: a school admin or teacher can never read 
 
 ## Problem Statement
 
-Indian K-12 schools largely assess students with one-size-fits-all paper tests that reveal a final score but little about *why* a student struggles or which topics to revisit. [NEEDS CONFIRMATION] Static tests also fail to calibrate to ability — strong students coast through easy items while weaker students stall on questions far above their level, so neither group gets a precise read on their gaps. [NEEDS CONFIRMATION]
+Indian K-12 schools largely assess students with one-size-fits-all paper tests that reveal a final score but little about *why* a student struggles or which topics to revisit. Static tests also fail to calibrate to ability — strong students coast through easy items while weaker students stall on questions far above their level, so neither group gets a precise read on their gaps.
 
-Exam Preparation was built to close that gap on two fronts. First, **adaptive testing** that tunes difficulty to each student in real time, producing a sharper, faster signal of true ability. Second, **plain-English AI reports** that translate raw accuracy-by-topic numbers into guidance a student — or a parent — can act on, including the landing page's framing of an "AI report ready — plain-English summary for parents." For schools, the goal is to give admins and teachers a managed, multi-tenant assessment system with per-class analytics, rather than a generic quiz tool. [NEEDS CONFIRMATION]
+Exam Preparation was built to close that gap on two fronts. First, **adaptive testing** that tunes difficulty to each student in real time, producing a sharper, faster signal of true ability. Second, **plain-English AI reports** that translate raw accuracy-by-topic numbers into guidance a student — or a parent — can act on, including the landing page's framing of an "AI report ready — plain-English summary for parents." For schools, the goal is to give admins and teachers a managed, multi-tenant assessment system with per-class analytics, rather than a generic quiz tool.
 
 ## Case Study
 

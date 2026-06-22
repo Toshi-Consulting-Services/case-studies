@@ -10,13 +10,13 @@ Several of the extensions are explicitly **vanilla-JS, zero-dependency** builds 
 
 Browsers ship powerful primitives but expose almost none of them to the user. Each extension in the suite targets a concrete, everyday friction:
 
-- **Screen time gets away from families.** Parents want visibility and gentle limits without shipping their kids' browsing to a cloud service. [NEEDS CONFIRMATION]
-- **Every site caps media at 100% volume and hides its EQ.** Quiet lectures, bass-light podcasts, and players that snap your playback speed back to 1× are a daily annoyance. [NEEDS CONFIRMATION]
+- **Screen time gets away from families.** Parents want visibility and gentle limits without shipping their kids' browsing to a cloud service.
+- **Every site caps media at 100% volume and hides its EQ.** Quiet lectures, bass-light podcasts, and players that snap your playback speed back to 1× are a daily annoyance.
 - **Lifting a component's real, computed styles out of a live page is tedious** — browser defaults and global resets pollute what you copy. Frontend Snipper exists to extract "pixel-perfect" structure plus resolved CSS.
-- **CSS layout is invisible.** Developers reason about Flexbox, Grid, the box model, positioning, overflow, and z-index from numbers in DevTools rather than seeing them on the page. [NEEDS CONFIRMATION]
-- **Sites dictate their own palette.** Readers who want dark, dimmed, or neon themes on arbitrary pages have no universal switch. [NEEDS CONFIRMATION]
+- **CSS layout is invisible.** Developers reason about Flexbox, Grid, the box model, positioning, overflow, and z-index from numbers in DevTools rather than seeing them on the page.
+- **Sites dictate their own palette.** Readers who want dark, dimmed, or neon themes on arbitrary pages have no universal switch.
 
-Building these as five small, independent extensions — rather than one monolith — keeps each one auditable, fast, and shippable on its own. [NEEDS CONFIRMATION]
+Building these as five small, independent extensions — rather than one monolith — keeps each one auditable, fast, and shippable on its own.
 
 ## Case Study
 

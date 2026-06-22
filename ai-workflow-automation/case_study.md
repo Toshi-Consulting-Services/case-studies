@@ -16,10 +16,10 @@ The workflows combine several models and integrations, each chosen per task:
 
 Inbound leads decay fast, and most small businesses cannot staff a phone line and a chat inbox around the clock. The result is missed calls, slow replies, and bookings that never happen.
 
-- **Speed-to-lead.** A lead that fills in a web form expects a near-instant response; a human callback hours later usually arrives after the prospect has moved on. [NEEDS CONFIRMATION]
-- **24/7 coverage.** Calls and WhatsApp messages arrive outside business hours, when no agent is available to answer. [NEEDS CONFIRMATION]
-- **Appointment booking friction.** Turning interest into a confirmed consultation requires checking a calendar and writing the lead into a CRM — manual steps that get skipped under load. [NEEDS CONFIRMATION]
-- **The answer-rate problem.** With outbound voice, most dials go unanswered, so the automation has to be cheap and persistent enough to be worthwhile. [NEEDS CONFIRMATION]
+- **Speed-to-lead.** A lead that fills in a web form expects a near-instant response; a human callback hours later usually arrives after the prospect has moved on.
+- **24/7 coverage.** Calls and WhatsApp messages arrive outside business hours, when no agent is available to answer.
+- **Appointment booking friction.** Turning interest into a confirmed consultation requires checking a calendar and writing the lead into a CRM — manual steps that get skipped under load.
+- **The answer-rate problem.** With outbound voice, most dials go unanswered, so the automation has to be cheap and persistent enough to be worthwhile.
 
 These workflows address that by answering instantly on every channel, qualifying the lead, and writing it straight into the system of record.
 

@@ -13,12 +13,12 @@ A live demo runs at **https://ulbdemo.sentinal-ai.in**.
 
 ## Problem Statement
 
-Municipal and government data sits in disconnected silos, and the people who most need answers from it — commissioners, engineers, department heads, field officers — generally can't write SQL. Reporting today means raising a request, waiting on a data team, and getting a static spreadsheet days later. [NEEDS CONFIRMATION]
+Municipal and government data sits in disconnected silos, and the people who most need answers from it — commissioners, engineers, department heads, field officers — generally can't write SQL. Reporting today means raising a request, waiting on a data team, and getting a static spreadsheet days later.
 
 That creates three problems Reporting is designed to solve:
 
-1. **Self-serve analytics without SQL.** Officers should be able to interrogate live data in natural language and get an answer immediately, not file a ticket. [NEEDS CONFIRMATION]
-2. **Local-language access.** Haryana governance runs in Hindi as much as English, so the assistant and its insights must be bilingual. [NEEDS CONFIRMATION]
+1. **Self-serve analytics without SQL.** Officers should be able to interrogate live data in natural language and get an answer immediately, not file a ticket.
+2. **Local-language access.** Haryana governance runs in Hindi as much as English, so the assistant and its insights must be bilingual.
 3. **Safety as a non-negotiable.** The moment you let an LLM generate SQL against a government database, you've created an attack surface. The design treats the AI as untrusted and puts a hard validator between it and the data.
 
 ## Case Study
